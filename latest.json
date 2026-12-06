@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-06",
+  "session": "London",
+  "scores": {
+    "USD": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "EUR": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "GBP": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "JPY": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "CHF": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "CAD": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "AUD": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "NZD": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "notes": {
+    "USD": "Initial cloud feed; fresh research pending.",
+    "EUR": "Initial cloud feed; fresh research pending.",
+    "GBP": "Initial cloud feed; fresh research pending.",
+    "JPY": "Initial cloud feed; fresh research pending.",
+    "CHF": "Initial cloud feed; fresh research pending.",
+    "CAD": "Initial cloud feed; fresh research pending.",
+    "AUD": "Initial cloud feed; fresh research pending.",
+    "NZD": "Initial cloud feed; fresh research pending."
+  },
+  "yields": {
+    "USD": {
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
+    },
+    "EUR": {
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
+    },
+    "GBP": {
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
+    },
+    "JPY": {
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
+    },
+    "CHF": {
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
+    },
+    "CAD": {
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
+    },
+    "AUD": {
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
+    },
+    "NZD": {
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
+    }
+  },
+  "banks": {
+    "USD": {
+      "stance": "Unknown",
+      "change": "",
+      "evidence": "Pending verified research"
+    },
+    "EUR": {
+      "stance": "Unknown",
+      "change": "",
+      "evidence": "Pending verified research"
+    },
+    "GBP": {
+      "stance": "Unknown",
+      "change": "",
+      "evidence": "Pending verified research"
+    },
+    "JPY": {
+      "stance": "Unknown",
+      "change": "",
+      "evidence": "Pending verified research"
+    },
+    "CHF": {
+      "stance": "Unknown",
+      "change": "",
+      "evidence": "Pending verified research"
+    },
+    "CAD": {
+      "stance": "Unknown",
+      "change": "",
+      "evidence": "Pending verified research"
+    },
+    "AUD": {
+      "stance": "Unknown",
+      "change": "",
+      "evidence": "Pending verified research"
+    },
+    "NZD": {
+      "stance": "Unknown",
+      "change": "",
+      "evidence": "Pending verified research"
+    }
+  },
+  "events": [],
+  "regime": "Unknown",
+  "thesis": "Cloud connection test only; no market assessment.",
+  "invalidation": "Not applicable",
+  "sources": "No market sources used for this initialization.",
+  "pairBriefings": {
+    "EURUSD": {
+      "outlook": "WAIT",
+      "reason": "Fresh research pending",
+      "invalidation": "Not applicable"
+    },
+    "GBPUSD": {
+      "outlook": "WAIT",
+      "reason": "Fresh research pending",
+      "invalidation": "Not applicable"
+    },
+    "USDJPY": {
+      "outlook": "WAIT",
+      "reason": "Fresh research pending",
+      "invalidation": "Not applicable"
+    },
+    "USDCHF": {
+      "outlook": "WAIT",
+      "reason": "Fresh research pending",
+      "invalidation": "Not applicable"
+    },
+    "USDCAD": {
+      "outlook": "WAIT",
+      "reason": "Fresh research pending",
+      "invalidation": "Not applicable"
+    },
+    "AUDUSD": {
+      "outlook": "WAIT",
+      "reason": "Fresh research pending",
+      "invalidation": "Not applicable"
+    },
+    "NZDUSD": {
+      "outlook": "WAIT",
+      "reason": "Fresh research pending",
+      "invalidation": "Not applicable"
+    }
+  }
+}
