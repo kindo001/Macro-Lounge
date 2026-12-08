@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "session": "London",
   "scores": {
     "USD": [
       null,
-      null,
+      0,
       null,
       null,
       null
@@ -26,9 +26,9 @@
     "JPY": [
       null,
       null,
+      0,
       null,
-      null,
-      null
+      1
     ],
     "CHF": [
       null,
@@ -42,14 +42,14 @@
       null,
       null,
       null,
-      null
+      -1
     ],
     "AUD": [
+      -1,
       null,
+      -1,
       null,
-      null,
-      null,
-      null
+      0
     ],
     "NZD": [
       null,
@@ -60,21 +60,21 @@
     ]
   },
   "notes": {
-    "USD": "Initial cloud feed; fresh research pending.",
-    "EUR": "Initial cloud feed; fresh research pending.",
-    "GBP": "Initial cloud feed; fresh research pending.",
-    "JPY": "Initial cloud feed; fresh research pending.",
-    "CHF": "Initial cloud feed; fresh research pending.",
-    "CAD": "Initial cloud feed; fresh research pending.",
-    "AUD": "Initial cloud feed; fresh research pending.",
-    "NZD": "Initial cloud feed; fresh research pending."
+    "USD": "Expected Fed hike is not fresh repricing; reported 2Y unchanged vs Friday. https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
+    "EUR": "GDP +0.4% q/q Dec 7; consensus unavailable. Italian holiday; wider euro market not assumed closed. https://estvelo.com/economic-calendar.html",
+    "GBP": "No verified fresh domestic surprise or yield change.",
+    "JPY": "Economy Watchers 45.7 vs 45.8, negligible miss; intervention vigilance supports JPY conditionally. https://www.fxstreet.com/economic-calendar?id=aa0c495f-c85e-4769-be35-06589c791fe9 https://www.fxstreet.com/news//australian-dollar-softens-against-japanese-yen-as-rba-keeps-rates-on-hold-at-485-202612080351",
+    "CHF": "SNB decision Dec 10; fresh repricing unavailable. https://estvelo.com/economic-calendar.html",
+    "CAD": "Oil modestly lower, mild headwind; BoC tomorrow. https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50",
+    "AUD": "RBA hold 4.85% expected; reported earlier easing pricing; NAB -19 vs -14. China trade mixed, scored neutral to avoid overstating. https://www.rba.gov.au/media-releases/2026/mr-26-33.html https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/ https://www.fxempire.com/tools/economic-calendar?timezone=america%2Fnew_york",
+    "NZD": "RBNZ tonight ET; no verified fresh repricing. https://estvelo.com/economic-calendar.html"
   },
   "yields": {
     "USD": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 4.804,
+      "previous": 4.804,
+      "source": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
+      "time": "Dec 7 reported observation vs Dec 4; exact time unverified; not live"
     },
     "EUR": {
       "current": "",
@@ -121,86 +121,127 @@
   },
   "banks": {
     "USD": {
-      "stance": "Unknown",
+      "stance": "Hawkish",
       "change": "",
-      "evidence": "Pending verified research"
+      "evidence": "Expected hike Dec 9; fresh repricing not verified. https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21"
     },
     "EUR": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Pending verified research"
+      "evidence": "Fresh repricing unverified"
     },
     "GBP": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Pending verified research"
+      "evidence": "Fresh repricing unverified"
     },
     "JPY": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Pending verified research"
+      "evidence": "Fresh repricing unverified"
     },
     "CHF": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Pending verified research"
+      "evidence": "Fresh repricing unverified"
     },
     "CAD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Pending verified research"
+      "evidence": "Fresh repricing unverified"
     },
     "AUD": {
-      "stance": "Unknown",
-      "change": "",
-      "evidence": "Pending verified research"
+      "stance": "Hawkish",
+      "change": -1,
+      "evidence": "Restrictive stance, but earlier easing priced; https://www.rba.gov.au/media-releases/2026/mr-26-33.html https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/"
     },
     "NZD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Pending verified research"
+      "evidence": "Fresh repricing unverified"
     }
   },
-  "events": [],
-  "regime": "Unknown",
-  "thesis": "Cloud connection test only; no market assessment.",
-  "invalidation": "Not applicable",
-  "sources": "No market sources used for this initialization.",
+  "events": [
+    {
+      "time": "08:30",
+      "c": "USD",
+      "name": "Revised productivity and costs",
+      "forecast": "",
+      "actual": "",
+      "impact": "Medium",
+      "unit": "",
+      "effect": "Context dependent"
+    },
+    {
+      "time": "08:30",
+      "c": "USD",
+      "name": "Trade balance",
+      "forecast": "",
+      "actual": "",
+      "impact": "Medium",
+      "unit": "USD bn",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "08:30",
+      "c": "CAD",
+      "name": "Merchandise trade",
+      "forecast": "",
+      "actual": "",
+      "impact": "Medium",
+      "unit": "CAD bn",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "20:00",
+      "c": "NZD",
+      "name": "RBNZ rate decision",
+      "forecast": "",
+      "actual": "",
+      "impact": "High",
+      "unit": "%",
+      "effect": "Higher bullish"
+    }
+  ],
+  "regime": "Mixed",
+  "thesis": "US tech selloff followed by Asian equity rebound. AUD repricing and domestic surprise negative; USDJPY direction unresolved. Oil modestly lower; Middle East fuel pressures persist. Italian holiday; other closures unverified.",
+  "invalidation": "Reassess on reversal of easing repricing, verified sovereign yield changes, US releases or central bank guidance.",
+  "sources": "Research cutoff Dec 8 04:02 ET; source publication dates Dec 7–8; exact timestamps not available for all reports. https://www.fxstreet.com/economic-calendar?id=aa0c495f-c85e-4769-be35-06589c791fe9 https://www.rba.gov.au/media-releases/2026/mr-26-33.html https://www.fxempire.com/tools/economic-calendar?timezone=america%2Fnew_york https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21 https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50 https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/ https://estvelo.com/economic-calendar.html",
   "pairBriefings": {
     "EURUSD": {
       "outlook": "WAIT",
-      "reason": "Fresh research pending",
-      "invalidation": "Not applicable"
+      "reason": "Incomplete factor coverage",
+      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
     },
     "GBPUSD": {
       "outlook": "WAIT",
-      "reason": "Fresh research pending",
-      "invalidation": "Not applicable"
+      "reason": "Incomplete factor coverage",
+      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
     },
     "USDJPY": {
       "outlook": "WAIT",
-      "reason": "Fresh research pending",
-      "invalidation": "Not applicable"
+      "reason": "Intervention risk and expected Fed tightening compete; Japan 2Y missing",
+      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
     },
     "USDCHF": {
       "outlook": "WAIT",
-      "reason": "Fresh research pending",
-      "invalidation": "Not applicable"
+      "reason": "Incomplete factor coverage",
+      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
     },
     "USDCAD": {
       "outlook": "WAIT",
-      "reason": "Fresh research pending",
-      "invalidation": "Not applicable"
+      "reason": "Incomplete factor coverage",
+      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
     },
     "AUDUSD": {
       "outlook": "WAIT",
-      "reason": "Fresh research pending",
-      "invalidation": "Not applicable"
+      "reason": "Conditional AUD downside on easing repricing and weak confidence; incomplete spread",
+      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
     },
     "NZDUSD": {
       "outlook": "WAIT",
-      "reason": "Fresh research pending",
-      "invalidation": "Not applicable"
+      "reason": "Incomplete factor coverage",
+      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
     }
   }
 }
