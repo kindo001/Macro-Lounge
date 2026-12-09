@@ -1,171 +1,201 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "session": "London",
   "scores": {
     "USD": [
       null,
-      0,
+      1,
       null,
-      null,
+      1,
       null
     ],
     "EUR": [
       null,
-      null,
-      null,
+      -1,
+      -1,
       null,
       null
     ],
     "GBP": [
       null,
-      null,
+      0,
       null,
       null,
       null
     ],
     "JPY": [
       null,
-      null,
       0,
       null,
-      1
+      null,
+      null
     ],
     "CHF": [
       null,
       null,
       null,
-      null,
+      1,
       null
     ],
     "CAD": [
       null,
       null,
       null,
-      null,
-      -1
+      -1,
+      1
     ],
     "AUD": [
-      -1,
+      null,
+      -2,
       null,
       -1,
-      null,
-      0
+      null
     ],
     "NZD": [
       null,
       null,
       null,
-      null,
+      -1,
       null
     ]
   },
   "notes": {
-    "USD": "Expected Fed hike is not fresh repricing; reported 2Y unchanged vs Friday. https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
-    "EUR": "GDP +0.4% q/q Dec 7; consensus unavailable. Italian holiday; wider euro market not assumed closed. https://estvelo.com/economic-calendar.html",
-    "GBP": "No verified fresh domestic surprise or yield change.",
-    "JPY": "Economy Watchers 45.7 vs 45.8, negligible miss; intervention vigilance supports JPY conditionally. https://www.fxstreet.com/economic-calendar?id=aa0c495f-c85e-4769-be35-06589c791fe9 https://www.fxstreet.com/news//australian-dollar-softens-against-japanese-yen-as-rba-keeps-rates-on-hold-at-485-202612080351",
-    "CHF": "SNB decision Dec 10; fresh repricing unavailable. https://estvelo.com/economic-calendar.html",
-    "CAD": "Oil modestly lower, mild headwind; BoC tomorrow. https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50",
-    "AUD": "RBA hold 4.85% expected; reported earlier easing pricing; NAB -19 vs -14. China trade mixed, scored neutral to avoid overstating. https://www.rba.gov.au/media-releases/2026/mr-26-33.html https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/ https://www.fxempire.com/tools/economic-calendar?timezone=america%2Fnew_york",
-    "NZD": "RBNZ tonight ET; no verified fresh repricing. https://estvelo.com/economic-calendar.html"
+    "USD": "Fed hike expected, not verified fresh repricing; risk aversion supports USD. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+    "EUR": "German trade balance 11.9B vs 16.4B; exports -2.1% vs -0.1%; same release counted once. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.fxstreet.com/economic-calendar?id=05a7a4c3-3fa0-4e2f-9417-8ded8487cf07",
+    "GBP": "No verified domestic surprise; yield move small. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+    "JPY": "Risk aversion may support yen but dollar strength dominates reported spot; yield spread widens. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+    "CHF": "Defensive risk exposure; no verified policy repricing. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+    "CAD": "BoC hike expected; elevated oil potentially supportive. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+    "AUD": "Asian tech selloff and China slowdown headwinds; yield decline. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+    "NZD": "RBNZ raised 25bp to 3%; consensus and fresh market repricing not independently verified; risk aversion headwind. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3"
   },
   "yields": {
     "USD": {
-      "current": 4.804,
-      "previous": 4.804,
-      "source": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
-      "time": "Dec 7 reported observation vs Dec 4; exact time unverified; not live"
+      "current": 4.83,
+      "previous": 4.79,
+      "source": "https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+      "time": "2026-12-08 vs 2026-12-07 reported snapshots; not live"
     },
     "EUR": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 3,
+      "previous": 3.04,
+      "source": "https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+      "time": "2026-12-08 vs 2026-12-07 reported snapshots; not live"
     },
     "GBP": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 4.87,
+      "previous": 4.86,
+      "source": "https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+      "time": "2026-12-08 vs 2026-12-07 reported snapshots; not live"
     },
     "JPY": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 1.85,
+      "previous": 1.86,
+      "source": "https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+      "time": "2026-12-08 vs 2026-12-07 reported snapshots; not live"
     },
     "CHF": {
-      "current": "",
+      "current": 0.334,
       "previous": "",
-      "source": "",
-      "time": ""
+      "source": "https://4xforecaster.com/yields/",
+      "time": "2026-12-08 dated snapshot; prior comparable observation unavailable"
     },
     "CAD": {
-      "current": "",
+      "current": 3.344,
       "previous": "",
-      "source": "",
-      "time": ""
+      "source": "https://4xforecaster.com/yields/",
+      "time": "2026-12-08 dated snapshot; prior comparable observation unavailable"
     },
     "AUD": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 4.56,
+      "previous": 4.64,
+      "source": "https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3",
+      "time": "2026-12-08 vs 2026-12-07 reported snapshots; not live"
     },
     "NZD": {
-      "current": "",
+      "current": 3.895,
       "previous": "",
-      "source": "",
-      "time": ""
+      "source": "https://4xforecaster.com/yields/",
+      "time": "2026-12-08 dated snapshot; prior comparable observation unavailable"
     }
   },
   "banks": {
     "USD": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "Expected hike Dec 9; fresh repricing not verified. https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21"
+      "evidence": "Fed hike expected, not verified fresh repricing; risk aversion supports USD. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
     },
     "EUR": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Fresh repricing unverified"
+      "evidence": "German trade balance 11.9B vs 16.4B; exports -2.1% vs -0.1%; same release counted once. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
     },
     "GBP": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Fresh repricing unverified"
+      "evidence": "No verified domestic surprise; yield move small. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
     },
     "JPY": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Fresh repricing unverified"
+      "evidence": "Risk aversion may support yen but dollar strength dominates reported spot; yield spread widens. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
     },
     "CHF": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Fresh repricing unverified"
+      "evidence": "Defensive risk exposure; no verified policy repricing. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
     },
     "CAD": {
-      "stance": "Unknown",
+      "stance": "Hawkish",
       "change": "",
-      "evidence": "Fresh repricing unverified"
+      "evidence": "BoC hike expected; elevated oil potentially supportive. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
     },
     "AUD": {
-      "stance": "Hawkish",
-      "change": -1,
-      "evidence": "Restrictive stance, but earlier easing priced; https://www.rba.gov.au/media-releases/2026/mr-26-33.html https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/"
-    },
-    "NZD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Fresh repricing unverified"
+      "evidence": "Asian tech selloff and China slowdown headwinds; yield decline. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
+    },
+    "NZD": {
+      "stance": "Hawkish",
+      "change": "",
+      "evidence": "RBNZ raised 25bp to 3%; consensus and fresh market repricing not independently verified; risk aversion headwind. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/"
     }
   },
   "events": [
     {
-      "time": "08:30",
+      "time": "02:00",
+      "c": "EUR",
+      "name": "German trade balance s.a. (October)",
+      "forecast": 16.4,
+      "actual": 11.9,
+      "impact": "Medium",
+      "unit": "EUR bn",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "09:45",
+      "c": "CAD",
+      "name": "Bank of Canada rate decision",
+      "forecast": "",
+      "actual": "",
+      "impact": "High",
+      "unit": "%",
+      "effect": "Context dependent"
+    },
+    {
+      "time": "10:00",
       "c": "USD",
-      "name": "Revised productivity and costs",
+      "name": "Existing home sales",
+      "forecast": 3.74,
+      "actual": "",
+      "impact": "Medium",
+      "unit": "million",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "10:30",
+      "c": "USD",
+      "name": "EIA crude oil inventories",
       "forecast": "",
       "actual": "",
       "impact": "Medium",
@@ -173,75 +203,55 @@
       "effect": "Context dependent"
     },
     {
-      "time": "08:30",
+      "time": "14:00",
       "c": "USD",
-      "name": "Trade balance",
-      "forecast": "",
-      "actual": "",
-      "impact": "Medium",
-      "unit": "USD bn",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "08:30",
-      "c": "CAD",
-      "name": "Merchandise trade",
-      "forecast": "",
-      "actual": "",
-      "impact": "Medium",
-      "unit": "CAD bn",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "20:00",
-      "c": "NZD",
-      "name": "RBNZ rate decision",
+      "name": "FOMC decision and projections",
       "forecast": "",
       "actual": "",
       "impact": "High",
       "unit": "%",
-      "effect": "Higher bullish"
+      "effect": "Context dependent"
     }
   ],
-  "regime": "Mixed",
-  "thesis": "US tech selloff followed by Asian equity rebound. AUD repricing and domestic surprise negative; USDJPY direction unresolved. Oil modestly lower; Middle East fuel pressures persist. Italian holiday; other closures unverified.",
-  "invalidation": "Reassess on reversal of easing repricing, verified sovereign yield changes, US releases or central bank guidance.",
-  "sources": "Research cutoff Dec 8 04:02 ET; source publication dates Dec 7–8; exact timestamps not available for all reports. https://www.fxstreet.com/economic-calendar?id=aa0c495f-c85e-4769-be35-06589c791fe9 https://www.rba.gov.au/media-releases/2026/mr-26-33.html https://www.fxempire.com/tools/economic-calendar?timezone=america%2Fnew_york https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21 https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50 https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/ https://estvelo.com/economic-calendar.html",
+  "regime": "Risk-off",
+  "thesis": "Asian technology selloff, elevated oil amid Iran supply disruption, Fed and BoC event risk. USDJPY conditional upside from wider 2Y spread; no qualified signals. Holiday/closure status not independently verified.",
+  "invalidation": "Risk rebound, oil reversal, dovish Fed surprise or narrowing US-Japan yield spread; reassess after decisions.",
+  "sources": "2026-12-09 research cutoff approximately 04:00 ET; Reuters Dec 9, AmBank Dec 9 (Dec 8/7 yields), 4xforecaster Dec 8 snapshot; exact publication times unavailable. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/ https://www.bixmalaysia.com/CMSPages/GetFile.aspx?guid=401377c2-ebd1-4b6c-9ece-e9b9fcb2b544#page=3 https://4xforecaster.com/yields/ https://www.fxstreet.com/economic-calendar?id=05a7a4c3-3fa0-4e2f-9417-8ded8487cf07 https://forex.tradingcharts.com/economic_calendar/2026-12-09.html?code=usd",
   "pairBriefings": {
     "EURUSD": {
       "outlook": "WAIT",
-      "reason": "Incomplete factor coverage",
-      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
+      "reason": "Conditional downside: weak German trade and wider US yield advantage",
+      "invalidation": "Reassess on policy surprise, risk reversal and complete factor spread >=10"
     },
     "GBPUSD": {
       "outlook": "WAIT",
-      "reason": "Incomplete factor coverage",
-      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
+      "reason": "Incomplete factors",
+      "invalidation": "Reassess on policy surprise, risk reversal and complete factor spread >=10"
     },
     "USDJPY": {
       "outlook": "WAIT",
-      "reason": "Intervention risk and expected Fed tightening compete; Japan 2Y missing",
-      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
+      "reason": "Conditional upside: US-Japan 2Y spread widened 5bp; Fed event risk",
+      "invalidation": "Reassess on policy surprise, risk reversal and complete factor spread >=10"
     },
     "USDCHF": {
       "outlook": "WAIT",
-      "reason": "Incomplete factor coverage",
-      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
+      "reason": "Competing defensive currencies",
+      "invalidation": "Reassess on policy surprise, risk reversal and complete factor spread >=10"
     },
     "USDCAD": {
       "outlook": "WAIT",
-      "reason": "Incomplete factor coverage",
-      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
+      "reason": "Oil support versus Fed/BoC event risk",
+      "invalidation": "Reassess on policy surprise, risk reversal and complete factor spread >=10"
     },
     "AUDUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional AUD downside on easing repricing and weak confidence; incomplete spread",
-      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
+      "reason": "Conditional downside: falling Australian yields and risk aversion",
+      "invalidation": "Reassess on policy surprise, risk reversal and complete factor spread >=10"
     },
     "NZDUSD": {
       "outlook": "WAIT",
-      "reason": "Incomplete factor coverage",
-      "invalidation": "Verified complete scores and absolute spread at least 10; reassess catalysts"
+      "reason": "RBNZ hike versus risk aversion",
+      "invalidation": "Reassess on policy surprise, risk reversal and complete factor spread >=10"
     }
   }
 }
