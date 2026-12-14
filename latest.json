@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-14",
   "session": "London",
   "scores": {
     "USD": [
-      1,
+      null,
       -1,
       null,
       null,
@@ -11,30 +11,30 @@
     ],
     "EUR": [
       null,
-      0,
+      -2,
       null,
       null,
       null
     ],
     "GBP": [
       null,
-      -1,
+      -2,
       null,
       null,
       null
     ],
     "JPY": [
       null,
-      -1,
       null,
+      1,
       null,
-      1
+      null
     ],
     "CHF": [
       null,
+      -1,
       null,
-      null,
-      null,
+      -1,
       null
     ],
     "CAD": [
@@ -42,7 +42,7 @@
       null,
       null,
       null,
-      0
+      -1
     ],
     "AUD": [
       null,
@@ -53,225 +53,175 @@
     ],
     "NZD": [
       null,
+      -1,
       null,
-      null,
-      null,
+      1,
       null
     ]
   },
   "notes": {
-    "USD": "Fed hiked to 4–4.25%; projected further tightening; Reuters reports 74% January hike probability, prior probability unavailable. 2Y fell 4bp. CPI pending. https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/ https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-    "EUR": "German 2Y unchanged; no fresh ECB repricing or domestic surprise verified. https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-    "GBP": "UK 2Y fell 3bp; no fresh BOE repricing verified. https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-    "JPY": "Japan 2Y fell 2bp; yen reached 161.68 per USD in reported trading; intervention risk, not confirmed intervention. BOJ hike expected, change unverified. https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/ https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-    "CHF": "SNB held 0% as expected; guidance repricing unverified. https://www.fxstreet.com/news/swiss-national-bank-leaves-interest-rates-unchanged-at-0-202612100831 https://www.fxstreet.com/news/swiss-franc-rises-ahead-of-expected-snb-hold-despite-rate-gap-headwinds-202612100458",
-    "CAD": "BoC raised to 2.75%, describes rate as middle of neutral zone; market repricing unverified. Oil broadly steady amid supply concerns. https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/ https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/",
-    "AUD": "Australia 2Y fell 1bp; no fresh RBA repricing or domestic surprise verified. https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-    "NZD": "Prior RBNZ hike not a fresh repricing observation; no new domestic surprise verified. https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/"
+    "USD": "Fed tightening backdrop; dollar seven weekly gains; no fresh rate repricing verified. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates",
+    "EUR": "ECB hike expected this week; German fitted 2Y down 6bp. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://lzzo.com/bonds/germany/2-year",
+    "GBP": "BoE hike less certain; UK benchmark 2Y down 11.38bp. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://ph.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
+    "JPY": "Tankan 27 vs 26 expected, outlook 23 vs 22; capex 11.4 vs 11.5. BOJ hike expected; intervention risk not confirmed. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates/gov-bond-2y",
+    "CHF": "2Y down 3bp; defensive demand may ease with equity rebound. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates",
+    "CAD": "2Y observation stale; Friday oil decline creates potential terms-of-trade headwind; CPI pending. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates https://www.ckeconomics.com/canada/calendar",
+    "AUD": "Asian equity rebound supportive but Australian equities lag; China data pending. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates",
+    "NZD": "NZD near multi-year lows; Asian equity rebound offers tentative support; domestic surprise unverified. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates"
   },
   "yields": {
     "USD": {
-      "current": 4.79,
-      "previous": 4.83,
-      "source": "https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-      "time": "2026-12-09 vs 2026-12-08 reported snapshots; not live; exact fixing times unavailable"
+      "current": 4.74,
+      "previous": 4.78,
+      "source": "https://fxmacrodata.com/rates",
+      "time": "2026 Dec 11; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
     },
     "EUR": {
-      "current": 3,
-      "previous": 3,
-      "source": "https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-      "time": "2026-12-09 vs 2026-12-08 reported snapshots; not live; exact fixing times unavailable"
+      "current": 2.97,
+      "previous": 3.03,
+      "source": "https://lzzo.com/bonds/germany/2-year",
+      "time": "2026 Dec 11 vs Dec 10; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
     },
     "GBP": {
-      "current": 4.84,
-      "previous": 4.87,
-      "source": "https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-      "time": "2026-12-09 vs 2026-12-08 reported snapshots; not live; exact fixing times unavailable"
+      "current": 4.7354,
+      "previous": 4.8492,
+      "source": "https://ph.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
+      "time": "2026 Dec 11 vs Dec 10; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
     },
     "JPY": {
-      "current": 1.83,
-      "previous": 1.85,
-      "source": "https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-      "time": "2026-12-09 vs 2026-12-08 reported snapshots; not live; exact fixing times unavailable"
+      "current": 1.82,
+      "previous": 1.82,
+      "source": "https://fxmacrodata.com/rates/gov-bond-2y",
+      "time": "2026 Dec 10; conflicting Dec 11 label on overview; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
     },
     "CHF": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 0.34,
+      "previous": 0.37,
+      "source": "https://fxmacrodata.com/rates",
+      "time": "2026 Dec 11; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
     },
     "CAD": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 3.19,
+      "previous": 3.23,
+      "source": "https://fxmacrodata.com/rates",
+      "time": "2026 Dec 10; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
     },
     "AUD": {
-      "current": 4.55,
-      "previous": 4.56,
-      "source": "https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3",
-      "time": "2026-12-09 vs 2026-12-08 reported snapshots; not live; exact fixing times unavailable"
+      "current": 4.54,
+      "previous": 4.55,
+      "source": "https://fxmacrodata.com/rates",
+      "time": "2026 Dec 11; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
     },
     "NZD": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 3.86,
+      "previous": 3.88,
+      "source": "https://fxmacrodata.com/rates",
+      "time": "2026 Dec 11; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
     }
   },
   "banks": {
     "USD": {
       "stance": "Hawkish",
-      "change": 1,
-      "evidence": "Fed hiked to 4–4.25%; projected further tightening; Reuters reports 74% January hike probability, prior probability unavailable. 2Y fell 4bp. CPI pending. https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/ https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3"
+      "change": "",
+      "evidence": "Fed tightening backdrop; dollar seven weekly gains; no fresh rate repricing verified. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     "EUR": {
-      "stance": "Unknown",
+      "stance": "Hawkish",
       "change": "",
-      "evidence": "German 2Y unchanged; no fresh ECB repricing or domestic surprise verified. https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3"
+      "evidence": "ECB hike expected this week; German fitted 2Y down 6bp. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     "GBP": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "UK 2Y fell 3bp; no fresh BOE repricing verified. https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3"
+      "evidence": "BoE hike less certain; UK benchmark 2Y down 11.38bp. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     "JPY": {
-      "stance": "Unknown",
+      "stance": "Hawkish",
       "change": "",
-      "evidence": "Japan 2Y fell 2bp; yen reached 161.68 per USD in reported trading; intervention risk, not confirmed intervention. BOJ hike expected, change unverified. https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/ https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3"
+      "evidence": "Tankan 27 vs 26 expected, outlook 23 vs 22; capex 11.4 vs 11.5. BOJ hike expected; intervention risk not confirmed. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     "CHF": {
-      "stance": "Neutral",
+      "stance": "Unknown",
       "change": "",
-      "evidence": "SNB held 0% as expected; guidance repricing unverified. https://www.fxstreet.com/news/swiss-national-bank-leaves-interest-rates-unchanged-at-0-202612100831 https://www.fxstreet.com/news/swiss-franc-rises-ahead-of-expected-snb-hold-despite-rate-gap-headwinds-202612100458"
+      "evidence": "2Y down 3bp; defensive demand may ease with equity rebound. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     "CAD": {
-      "stance": "Neutral",
+      "stance": "Unknown",
       "change": "",
-      "evidence": "BoC raised to 2.75%, describes rate as middle of neutral zone; market repricing unverified. Oil broadly steady amid supply concerns. https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/ https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+      "evidence": "2Y observation stale; Friday oil decline creates potential terms-of-trade headwind; CPI pending. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     "AUD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Australia 2Y fell 1bp; no fresh RBA repricing or domestic surprise verified. https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3"
+      "evidence": "Asian equity rebound supportive but Australian equities lag; China data pending. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     "NZD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Prior RBNZ hike not a fresh repricing observation; no new domestic surprise verified. https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/"
+      "evidence": "NZD near multi-year lows; Asian equity rebound offers tentative support; domestic surprise unverified. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     }
   },
   "events": [
     {
-      "time": "03:30",
-      "c": "CHF",
-      "name": "SNB policy rate",
-      "forecast": 0,
-      "actual": 0,
-      "impact": "High",
-      "unit": "%",
-      "effect": "Context dependent"
-    },
-    {
       "time": "08:30",
-      "c": "USD",
-      "name": "CPI m/m",
-      "forecast": 0,
-      "actual": "",
-      "impact": "High",
-      "unit": "%",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "08:30",
-      "c": "USD",
-      "name": "CPI y/y",
-      "forecast": 3.7,
-      "actual": "",
-      "impact": "High",
-      "unit": "%",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "08:30",
-      "c": "USD",
-      "name": "Core CPI m/m",
-      "forecast": 0.2,
-      "actual": "",
-      "impact": "High",
-      "unit": "%",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "08:30",
-      "c": "USD",
-      "name": "Core CPI y/y",
-      "forecast": 2.9,
-      "actual": "",
-      "impact": "High",
-      "unit": "%",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "08:30",
-      "c": "USD",
-      "name": "Initial jobless claims",
-      "forecast": 193,
-      "actual": "",
-      "impact": "Medium",
-      "unit": "thousand",
-      "effect": "Lower bullish"
-    },
-    {
-      "time": "14:00",
-      "c": "USD",
-      "name": "Federal budget balance",
+      "c": "CAD",
+      "name": "November CPI",
       "forecast": "",
       "actual": "",
-      "impact": "Low",
-      "unit": "USD bn",
-      "effect": "Context dependent"
+      "impact": "High",
+      "unit": "%",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "08:30",
+      "c": "CAD",
+      "name": "October manufacturing survey",
+      "forecast": "",
+      "actual": "",
+      "impact": "Medium",
+      "unit": "",
+      "effect": "Higher bullish"
     }
   ],
-  "regime": "Mixed",
-  "thesis": "Fed guidance supports USD conditionally, but US 2Y fell and Asian equities rose while US futures weakened. No complete currency ranking or qualified signals. No specific holiday closure verified; US cash equities not yet open. Risk factor left unassessed given mixed evidence.",
-  "invalidation": "Soft US CPI, falling US yields, stronger BOJ tightening expectations or intervention; reassess after 08:30 ET.",
-  "sources": "Cutoff 2026-12-10 04:02 ET. Reuters Dec 10 https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/ https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/; AP Dec 10 https://apnews.com/article/2a6a615c765132b891b83eb692974919; AmBank Dec 10 https://bixmalaysia.com/CMSPages/GetFile.aspx?guid=a5099172-3ae3-48a9-b9b3-f33584344753#page=3; BoC Dec 9 https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/; FXStreet Dec 10 08:31 UTC https://www.fxstreet.com/news/swiss-national-bank-leaves-interest-rates-unchanged-at-0-202612100831, 04:58 UTC https://www.fxstreet.com/news/swiss-franc-rises-ahead-of-expected-snb-hold-despite-rate-gap-headwinds-202612100458; US Bank consensus Dec 4 https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf#page=6. Exact publication times not verified for Reuters/AP/AmBank.",
+  "regime": "Risk-on",
+  "thesis": "Tentative Asian risk rebound after Friday oil decline; USD retains established policy backdrop but fresh repricing unverified. JPY Tankan positive. No complete ranking or qualified signal. Weekend closed; US cash equities not yet open; Asia holiday calendar reports none this week, other closures unverified. China data and NZ current account tonight, exact ET unverified. ECB/BoE Dec 17, BOJ Dec 18 local.",
+  "invalidation": "Reversal of equity rebound, renewed oil shock, or fresh relative policy repricing; USDJPY upside thesis challenged by narrowing yield spread, BOJ tightening or intervention.",
+  "sources": "Cutoff 2026-12-14 04:04 ET. Reuters Dec 13 20:30 ET https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174; FXStreet Dec 14 06:48 UTC https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648; AP Dec 14 (exact time unverified) https://apnews.com/article/12f8d875dd55c856d37575647ac9437c; yield observations Dec 10–11 https://fxmacrodata.com/rates https://lzzo.com/bonds/germany/2-year https://ph.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data https://fxmacrodata.com/rates/gov-bond-2y; Canada calendar Dec 14 https://www.ckeconomics.com/canada/calendar",
   "pairBriefings": {
     "EURUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside from Fed guidance; German yield unchanged",
-      "invalidation": "Reassess after US CPI and verified relative policy/yield changes"
+      "reason": "Conditional downside from German yields; ECB event risk",
+      "invalidation": "Hawkish ECB repricing"
     },
     "GBPUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside from Fed guidance and UK yield decline",
-      "invalidation": "Reassess after US CPI and verified relative policy/yield changes"
+      "reason": "Conditional downside from UK yield decline",
+      "invalidation": "Hawkish BoE repricing"
     },
     "USDJPY": {
       "outlook": "WAIT",
-      "reason": "Conditional upside from Fed guidance, but US-Japan 2Y spread narrowed 2bp to 296bp; intervention risk",
-      "invalidation": "Soft US CPI, narrowing yield spread, BOJ repricing or intervention"
+      "reason": "Conditional upside from established Fed backdrop, offset by positive Tankan and intervention risk; US 2Y 4.74 vs Japan 1.82 on different dates",
+      "invalidation": "BOJ repricing, narrowing yield spread or intervention"
     },
     "USDCHF": {
       "outlook": "WAIT",
-      "reason": "Conditional upside from Fed/SNB divergence; hold expected",
-      "invalidation": "Reassess after US CPI and verified relative policy/yield changes"
+      "reason": "No clear relative impulse",
+      "invalidation": "Fresh relative yield or policy changes"
     },
     "USDCAD": {
       "outlook": "WAIT",
-      "reason": "Both Fed and BoC hiked; oil steady; no clear relative impulse",
-      "invalidation": "Reassess after US CPI and verified relative policy/yield changes"
+      "reason": "Conditional upside if oil weakness persists; CPI pending",
+      "invalidation": "Hot Canadian CPI or oil rebound"
     },
     "AUDUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside from Fed guidance; Australian yield nearly unchanged",
-      "invalidation": "Reassess after US CPI and verified relative policy/yield changes"
+      "reason": "Risk rebound offsets dollar backdrop",
+      "invalidation": "Risk reversal or RBA repricing"
     },
     "NZDUSD": {
       "outlook": "WAIT",
-      "reason": "Fed tightening versus prior RBNZ hike; insufficient fresh evidence",
-      "invalidation": "Reassess after US CPI and verified relative policy/yield changes"
+      "reason": "Risk rebound offsets dollar backdrop",
+      "invalidation": "Risk reversal or RBNZ repricing"
     }
   }
 }
