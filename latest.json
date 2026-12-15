@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "session": "London",
   "scores": {
     "USD": [
       null,
       -1,
       null,
-      null,
+      1,
       null
     ],
     "EUR": [
       null,
-      -2,
+      0,
       null,
       null,
       null
     ],
     "GBP": [
       null,
-      -2,
-      null,
+      -1,
+      -1,
       null,
       null
     ],
     "JPY": [
       null,
+      0,
       null,
-      1,
       null,
       null
     ],
@@ -34,7 +34,7 @@
       null,
       -1,
       null,
-      -1,
+      null,
       null
     ],
     "CAD": [
@@ -46,127 +46,197 @@
     ],
     "AUD": [
       null,
-      0,
+      -2,
       null,
-      null,
-      null
+      -1,
+      -1
     ],
     "NZD": [
       null,
-      -1,
+      0,
       null,
-      1,
+      -1,
       null
     ]
   },
   "notes": {
-    "USD": "Fed tightening backdrop; dollar seven weekly gains; no fresh rate repricing verified. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates",
-    "EUR": "ECB hike expected this week; German fitted 2Y down 6bp. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://lzzo.com/bonds/germany/2-year",
-    "GBP": "BoE hike less certain; UK benchmark 2Y down 11.38bp. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://ph.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
-    "JPY": "Tankan 27 vs 26 expected, outlook 23 vs 22; capex 11.4 vs 11.5. BOJ hike expected; intervention risk not confirmed. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates/gov-bond-2y",
-    "CHF": "2Y down 3bp; defensive demand may ease with equity rebound. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates",
-    "CAD": "2Y observation stale; Friday oil decline creates potential terms-of-trade headwind; CPI pending. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates https://www.ckeconomics.com/canada/calendar",
-    "AUD": "Asian equity rebound supportive but Australian equities lag; China data pending. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates",
-    "NZD": "NZD near multi-year lows; Asian equity rebound offers tentative support; domestic surprise unverified. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174 https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648 https://apnews.com/article/12f8d875dd55c856d37575647ac9437c https://fxmacrodata.com/rates"
+    "USD": "Fed tightening backdrop; defensive demand; PPI pending. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/",
+    "EUR": "ECB hike expected; German wholesale prices fell 0.4% monthly, consensus unavailable. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://lzzo.com/bonds/germany/2-year",
+    "GBP": "Unemployment 4.7 vs 4.6%; wages 3.3 vs 3.4%; employment 114k vs 170k. One labor impulse. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://ca.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
+    "JPY": "BOJ hike expected; USDJPY 161.84 early Asia; intervention risk not confirmation. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/",
+    "CHF": "Producer inflation 1.8% yearly vs prior 0.9%; consensus unavailable. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://ca.investing.com/rates-bonds/switzerland-2-year-bond-yield-historical-data",
+    "CAD": "Commodity weakness potential headwind; latest yield stale. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://watchtowerterminal.com/government-bond-yield-curves/",
+    "AUD": "Westpac sentiment +6.7% vs prior -2.7%, no consensus; China industrial output 4.6 vs 5.0%, retail 0.5 vs 0.7%, investment -8.9 vs -8.3%; one China demand catalyst distinct from equity risk. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://ca.investing.com/rates-bonds/australia-2-year-bond-yield-historical-data",
+    "NZD": "Risk aversion weighs on NZD; current account pending. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://www.investing.com/rates-bonds/new-zealand-2-years-bond-yield-historical-data"
   },
   "yields": {
     "USD": {
-      "current": 4.74,
-      "previous": 4.78,
-      "source": "https://fxmacrodata.com/rates",
-      "time": "2026 Dec 11; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
+      "current": 4.72,
+      "previous": 4.74,
+      "source": "https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/",
+      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
     },
     "EUR": {
-      "current": 2.97,
-      "previous": 3.03,
+      "current": 2.98,
+      "previous": 2.97,
       "source": "https://lzzo.com/bonds/germany/2-year",
-      "time": "2026 Dec 11 vs Dec 10; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
+      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
     },
     "GBP": {
-      "current": 4.7354,
-      "previous": 4.8492,
-      "source": "https://ph.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
-      "time": "2026 Dec 11 vs Dec 10; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
+      "current": 4.706,
+      "previous": 4.7354,
+      "source": "https://ca.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
+      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
     },
     "JPY": {
-      "current": 1.82,
-      "previous": 1.82,
-      "source": "https://fxmacrodata.com/rates/gov-bond-2y",
-      "time": "2026 Dec 10; conflicting Dec 11 label on overview; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
+      "current": 1.79,
+      "previous": 1.8,
+      "source": "https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/",
+      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
     },
     "CHF": {
-      "current": 0.34,
-      "previous": 0.37,
-      "source": "https://fxmacrodata.com/rates",
-      "time": "2026 Dec 11; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
+      "current": 0.189,
+      "previous": 0.23,
+      "source": "https://ca.investing.com/rates-bonds/switzerland-2-year-bond-yield-historical-data",
+      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
     },
     "CAD": {
-      "current": 3.19,
-      "previous": 3.23,
-      "source": "https://fxmacrodata.com/rates",
-      "time": "2026 Dec 10; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
+      "current": 3.15,
+      "previous": "",
+      "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
+      "time": "2026-12-11; stale; prior unavailable"
     },
     "AUD": {
-      "current": 4.54,
-      "previous": 4.55,
-      "source": "https://fxmacrodata.com/rates",
-      "time": "2026 Dec 11; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
+      "current": 4.457,
+      "previous": 4.666,
+      "source": "https://ca.investing.com/rates-bonds/australia-2-year-bond-yield-historical-data",
+      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
     },
     "NZD": {
-      "current": 3.86,
-      "previous": 3.88,
-      "source": "https://fxmacrodata.com/rates",
-      "time": "2026 Dec 11; reported historical observation, not live; previous inferred from reported change where not explicitly listed"
+      "current": 3.873,
+      "previous": 3.865,
+      "source": "https://www.investing.com/rates-bonds/new-zealand-2-years-bond-yield-historical-data",
+      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
     }
   },
   "banks": {
     "USD": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "Fed tightening backdrop; dollar seven weekly gains; no fresh rate repricing verified. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+      "evidence": "Fed tightening backdrop; defensive demand; PPI pending. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
     },
     "EUR": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "ECB hike expected this week; German fitted 2Y down 6bp. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+      "evidence": "ECB hike expected; German wholesale prices fell 0.4% monthly, consensus unavailable. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
     },
     "GBP": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "BoE hike less certain; UK benchmark 2Y down 11.38bp. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+      "evidence": "Unemployment 4.7 vs 4.6%; wages 3.3 vs 3.4%; employment 114k vs 170k. One labor impulse. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
     },
     "JPY": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "Tankan 27 vs 26 expected, outlook 23 vs 22; capex 11.4 vs 11.5. BOJ hike expected; intervention risk not confirmed. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+      "evidence": "BOJ hike expected; USDJPY 161.84 early Asia; intervention risk not confirmation. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
     },
     "CHF": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "2Y down 3bp; defensive demand may ease with equity rebound. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+      "evidence": "Producer inflation 1.8% yearly vs prior 0.9%; consensus unavailable. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
     },
     "CAD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "2Y observation stale; Friday oil decline creates potential terms-of-trade headwind; CPI pending. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+      "evidence": "Commodity weakness potential headwind; latest yield stale. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
     },
     "AUD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Asian equity rebound supportive but Australian equities lag; China data pending. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+      "evidence": "Westpac sentiment +6.7% vs prior -2.7%, no consensus; China industrial output 4.6 vs 5.0%, retail 0.5 vs 0.7%, investment -8.9 vs -8.3%; one China demand catalyst distinct from equity risk. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
     },
     "NZD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "NZD near multi-year lows; Asian equity rebound offers tentative support; domestic surprise unverified. https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+      "evidence": "Risk aversion weighs on NZD; current account pending. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
     }
   },
   "events": [
     {
+      "time": "02:00",
+      "c": "GBP",
+      "name": "Unemployment rate",
+      "forecast": 4.6,
+      "actual": 4.7,
+      "impact": "High",
+      "unit": "%",
+      "effect": "Lower bullish"
+    },
+    {
+      "time": "02:00",
+      "c": "GBP",
+      "name": "Wage growth",
+      "forecast": 3.4,
+      "actual": 3.3,
+      "impact": "High",
+      "unit": "%",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "05:00",
+      "c": "EUR",
+      "name": "German ZEW sentiment",
+      "forecast": 30.8,
+      "actual": "",
+      "impact": "Medium",
+      "unit": "index",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "05:00",
+      "c": "EUR",
+      "name": "Eurozone industrial production m/m",
+      "forecast": -0.1,
+      "actual": "",
+      "impact": "Medium",
+      "unit": "%",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "08:15",
+      "c": "CAD",
+      "name": "Housing starts",
+      "forecast": 250,
+      "actual": "",
+      "impact": "Medium",
+      "unit": "K",
+      "effect": "Higher bullish"
+    },
+    {
       "time": "08:30",
       "c": "CAD",
-      "name": "November CPI",
-      "forecast": "",
+      "name": "Wholesale sales m/m",
+      "forecast": -1.8,
+      "actual": "",
+      "impact": "Medium",
+      "unit": "%",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "08:30",
+      "c": "USD",
+      "name": "Empire State index",
+      "forecast": 10,
+      "actual": "",
+      "impact": "Medium",
+      "unit": "index",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "08:30",
+      "c": "USD",
+      "name": "PPI m/m",
+      "forecast": -0.2,
       "actual": "",
       "impact": "High",
       "unit": "%",
@@ -174,54 +244,64 @@
     },
     {
       "time": "08:30",
-      "c": "CAD",
-      "name": "October manufacturing survey",
-      "forecast": "",
+      "c": "USD",
+      "name": "Core PPI m/m",
+      "forecast": 0.2,
+      "actual": "",
+      "impact": "High",
+      "unit": "%",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "16:45",
+      "c": "NZD",
+      "name": "Current account % GDP",
+      "forecast": -3.7,
       "actual": "",
       "impact": "Medium",
-      "unit": "",
+      "unit": "%",
       "effect": "Higher bullish"
     }
   ],
-  "regime": "Risk-on",
-  "thesis": "Tentative Asian risk rebound after Friday oil decline; USD retains established policy backdrop but fresh repricing unverified. JPY Tankan positive. No complete ranking or qualified signal. Weekend closed; US cash equities not yet open; Asia holiday calendar reports none this week, other closures unverified. China data and NZ current account tonight, exact ET unverified. ECB/BoE Dec 17, BOJ Dec 18 local.",
-  "invalidation": "Reversal of equity rebound, renewed oil shock, or fresh relative policy repricing; USDJPY upside thesis challenged by narrowing yield spread, BOJ tightening or intervention.",
-  "sources": "Cutoff 2026-12-14 04:04 ET. Reuters Dec 13 20:30 ET https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174; FXStreet Dec 14 06:48 UTC https://www.fxstreet.com/analysis/tankan-surveys-hit-multi-year-highs-ahead-of-expected-boj-rate-hike-on-friday-202612140648; AP Dec 14 (exact time unverified) https://apnews.com/article/12f8d875dd55c856d37575647ac9437c; yield observations Dec 10–11 https://fxmacrodata.com/rates https://lzzo.com/bonds/germany/2-year https://ph.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data https://fxmacrodata.com/rates/gov-bond-2y; Canada calendar Dec 14 https://www.ckeconomics.com/canada/calendar",
+  "regime": "Risk-off",
+  "thesis": "Asian equity weakness and defensive USD demand; China demand misses and commodity weakness pressure AUD. No fully assessed currency or qualified signal. Yield scores: <=1bp neutral, >1 to <5bp moderate, >=5bp strong. US cash equities not yet open; other holiday closures unverified. ECB, BOE, BOJ decisions later this week.",
+  "invalidation": "Risk recovery, softer US PPI, hawkish non-US repricing or commodity rebound; USDJPY vulnerable to BOJ tightening and intervention.",
+  "sources": "2026-12-15 research; Reuters early Asia Dec 14 20:24 ET https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096; Reuters Dec 15 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/; XTB Dec 15 08:34 displayed local time https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany; yields Dec 14/11 https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/ https://lzzo.com/bonds/germany/2-year https://ca.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/ https://ca.investing.com/rates-bonds/switzerland-2-year-bond-yield-historical-data https://watchtowerterminal.com/government-bond-yield-curves/ https://ca.investing.com/rates-bonds/australia-2-year-bond-yield-historical-data https://www.investing.com/rates-bonds/new-zealand-2-years-bond-yield-historical-data",
   "pairBriefings": {
     "EURUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside from German yields; ECB event risk",
-      "invalidation": "Hawkish ECB repricing"
+      "reason": "ECB event risk offsets USD defensive demand",
+      "invalidation": "Hawkish ECB or softer US PPI"
     },
     "GBPUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside from UK yield decline",
-      "invalidation": "Hawkish BoE repricing"
+      "reason": "Conditional downside: weak labor and defensive USD",
+      "invalidation": "Hawkish BoE or softer US PPI"
     },
     "USDJPY": {
       "outlook": "WAIT",
-      "reason": "Conditional upside from established Fed backdrop, offset by positive Tankan and intervention risk; US 2Y 4.74 vs Japan 1.82 on different dates",
-      "invalidation": "BOJ repricing, narrowing yield spread or intervention"
+      "reason": "Conditional upside from USD demand but BOJ hike and intervention risks; 293bp indicative 2Y spread vs 294 prior",
+      "invalidation": "BOJ repricing, intervention or narrowing spread"
     },
     "USDCHF": {
       "outlook": "WAIT",
-      "reason": "No clear relative impulse",
-      "invalidation": "Fresh relative yield or policy changes"
+      "reason": "Competing defensive currencies; CHF yield decline",
+      "invalidation": "Relative policy or yield reversal"
     },
     "USDCAD": {
       "outlook": "WAIT",
-      "reason": "Conditional upside if oil weakness persists; CPI pending",
-      "invalidation": "Hot Canadian CPI or oil rebound"
+      "reason": "Conditional upside on commodity weakness",
+      "invalidation": "Oil rebound or strong Canadian data"
     },
     "AUDUSD": {
       "outlook": "WAIT",
-      "reason": "Risk rebound offsets dollar backdrop",
-      "invalidation": "Risk reversal or RBA repricing"
+      "reason": "Conditional downside on China demand miss, risk aversion and yield decline",
+      "invalidation": "China stimulus, risk recovery or softer US PPI"
     },
     "NZDUSD": {
       "outlook": "WAIT",
-      "reason": "Risk rebound offsets dollar backdrop",
-      "invalidation": "Risk reversal or RBNZ repricing"
+      "reason": "Conditional downside on risk aversion",
+      "invalidation": "Risk recovery or strong NZ data"
     }
   }
 }
