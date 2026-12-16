@@ -1,307 +1,267 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "session": "London",
   "scores": {
     "USD": [
       null,
       -1,
       null,
-      1,
+      null,
       null
     ],
     "EUR": [
       null,
-      0,
       null,
+      -1,
       null,
       null
     ],
     "GBP": [
       null,
-      -1,
-      -1,
+      null,
+      null,
       null,
       null
     ],
     "JPY": [
       null,
-      0,
       null,
       null,
-      null
+      null,
+      -1
     ],
     "CHF": [
       null,
-      -1,
+      null,
       null,
       null,
       null
     ],
     "CAD": [
       null,
-      null,
+      0,
       null,
       null,
       -1
     ],
     "AUD": [
       null,
-      -2,
       null,
-      -1,
+      null,
+      null,
       -1
     ],
     "NZD": [
       null,
-      0,
       null,
-      -1,
+      null,
+      null,
       null
     ]
   },
   "notes": {
-    "USD": "Fed tightening backdrop; defensive demand; PPI pending. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/",
-    "EUR": "ECB hike expected; German wholesale prices fell 0.4% monthly, consensus unavailable. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://lzzo.com/bonds/germany/2-year",
-    "GBP": "Unemployment 4.7 vs 4.6%; wages 3.3 vs 3.4%; employment 114k vs 170k. One labor impulse. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://ca.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
-    "JPY": "BOJ hike expected; USDJPY 161.84 early Asia; intervention risk not confirmation. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/",
-    "CHF": "Producer inflation 1.8% yearly vs prior 0.9%; consensus unavailable. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://ca.investing.com/rates-bonds/switzerland-2-year-bond-yield-historical-data",
-    "CAD": "Commodity weakness potential headwind; latest yield stale. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://watchtowerterminal.com/government-bond-yield-curves/",
-    "AUD": "Westpac sentiment +6.7% vs prior -2.7%, no consensus; China industrial output 4.6 vs 5.0%, retail 0.5 vs 0.7%, investment -8.9 vs -8.3%; one China demand catalyst distinct from equity risk. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://ca.investing.com/rates-bonds/australia-2-year-bond-yield-historical-data",
-    "NZD": "Risk aversion weighs on NZD; current account pending. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany https://www.investing.com/rates-bonds/new-zealand-2-years-bond-yield-historical-data"
+    "USD": "Dollar index 106.01; January hike probability 81.5%, prior comparable probability unverified; softer PPI, exact surprise unverified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
+    "EUR": "German ZEW 24 below expectations; ECB hike expected. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
+    "GBP": "UK CPI pending verification; BOE decision tomorrow. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
+    "JPY": "Exports 11.5% vs 15.1% expected; manufacturing PMI 54.8; mixed data; trade deficit 1.2 trillion yen; USDJPY 162.04. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
+    "CHF": "No fresh domestic surprise or policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
+    "CAD": "Oil near four-month lows after Tuesday decline; terms-of-trade headwind. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
+    "AUD": "Activity contracted; bank credit stress warning; no verified consensus. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
+    "NZD": "NZD down 0.3%; domestic surprise and funding repricing unverified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026"
   },
   "yields": {
     "USD": {
-      "current": 4.72,
-      "previous": 4.74,
-      "source": "https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/",
-      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
+      "current": 4.689,
+      "previous": 4.7356,
+      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
+      "time": "Dec 15 Reuters reported change -4.66bp; previous reconstructed"
     },
     "EUR": {
-      "current": 2.98,
-      "previous": 2.97,
-      "source": "https://lzzo.com/bonds/germany/2-year",
-      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
+      "current": 2.95,
+      "previous": "",
+      "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
+      "time": "Dec 15"
     },
     "GBP": {
-      "current": 4.706,
-      "previous": 4.7354,
-      "source": "https://ca.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data",
-      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
+      "current": 4.55,
+      "previous": "",
+      "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
+      "time": "Dec 14 stale"
     },
     "JPY": {
       "current": 1.79,
-      "previous": 1.8,
-      "source": "https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/",
-      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
+      "previous": "",
+      "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
+      "time": "Dec 14 stale"
     },
     "CHF": {
-      "current": 0.189,
-      "previous": 0.23,
-      "source": "https://ca.investing.com/rates-bonds/switzerland-2-year-bond-yield-historical-data",
-      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
     },
     "CAD": {
       "current": 3.15,
-      "previous": "",
-      "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
-      "time": "2026-12-11; stale; prior unavailable"
+      "previous": 3.14,
+      "source": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/daily-points/dailypoints20261215.pdf",
+      "time": "Dec 15 07:50 ET snapshot vs one day prior"
     },
     "AUD": {
-      "current": 4.457,
-      "previous": 4.666,
-      "source": "https://ca.investing.com/rates-bonds/australia-2-year-bond-yield-historical-data",
-      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
+      "current": 4.54,
+      "previous": "",
+      "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
+      "time": "Dec 9 stale"
     },
     "NZD": {
-      "current": 3.873,
-      "previous": 3.865,
-      "source": "https://www.investing.com/rates-bonds/new-zealand-2-years-bond-yield-historical-data",
-      "time": "2026-12-14 vs 2026-12-11; historical closes, not live; local times differ"
+      "current": "",
+      "previous": "",
+      "source": "",
+      "time": ""
     }
   },
   "banks": {
     "USD": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "Fed tightening backdrop; defensive demand; PPI pending. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
     },
     "EUR": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "ECB hike expected; German wholesale prices fell 0.4% monthly, consensus unavailable. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
     },
     "GBP": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Unemployment 4.7 vs 4.6%; wages 3.3 vs 3.4%; employment 114k vs 170k. One labor impulse. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
     },
     "JPY": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "BOJ hike expected; USDJPY 161.84 early Asia; intervention risk not confirmation. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
     },
     "CHF": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Producer inflation 1.8% yearly vs prior 0.9%; consensus unavailable. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
     },
     "CAD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Commodity weakness potential headwind; latest yield stale. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
     },
     "AUD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Westpac sentiment +6.7% vs prior -2.7%, no consensus; China industrial output 4.6 vs 5.0%, retail 0.5 vs 0.7%, investment -8.9 vs -8.3%; one China demand catalyst distinct from equity risk. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
     },
     "NZD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "Risk aversion weighs on NZD; current account pending. No measured fresh policy repricing. https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
     }
   },
   "events": [
     {
       "time": "02:00",
       "c": "GBP",
-      "name": "Unemployment rate",
-      "forecast": 4.6,
-      "actual": 4.7,
+      "name": "CPI",
+      "forecast": "",
+      "actual": "",
       "impact": "High",
-      "unit": "%",
-      "effect": "Lower bullish"
+      "unit": "",
+      "effect": "Context dependent"
     },
     {
-      "time": "02:00",
+      "time": "04:00",
+      "c": "EUR",
+      "name": "Flash eurozone PMI",
+      "forecast": "",
+      "actual": "",
+      "impact": "Medium",
+      "unit": "",
+      "effect": "Context dependent"
+    },
+    {
+      "time": "04:30",
       "c": "GBP",
-      "name": "Wage growth",
-      "forecast": 3.4,
-      "actual": 3.3,
-      "impact": "High",
-      "unit": "%",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "05:00",
-      "c": "EUR",
-      "name": "German ZEW sentiment",
-      "forecast": 30.8,
+      "name": "Flash PMI",
+      "forecast": "",
       "actual": "",
       "impact": "Medium",
-      "unit": "index",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "05:00",
-      "c": "EUR",
-      "name": "Eurozone industrial production m/m",
-      "forecast": -0.1,
-      "actual": "",
-      "impact": "Medium",
-      "unit": "%",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "08:15",
-      "c": "CAD",
-      "name": "Housing starts",
-      "forecast": 250,
-      "actual": "",
-      "impact": "Medium",
-      "unit": "K",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "08:30",
-      "c": "CAD",
-      "name": "Wholesale sales m/m",
-      "forecast": -1.8,
-      "actual": "",
-      "impact": "Medium",
-      "unit": "%",
-      "effect": "Higher bullish"
+      "unit": "",
+      "effect": "Context dependent"
     },
     {
       "time": "08:30",
       "c": "USD",
-      "name": "Empire State index",
-      "forecast": 10,
-      "actual": "",
-      "impact": "Medium",
-      "unit": "index",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "08:30",
-      "c": "USD",
-      "name": "PPI m/m",
-      "forecast": -0.2,
+      "name": "Retail sales",
+      "forecast": "",
       "actual": "",
       "impact": "High",
-      "unit": "%",
-      "effect": "Higher bullish"
+      "unit": "",
+      "effect": "Context dependent"
     },
     {
-      "time": "08:30",
+      "time": "",
       "c": "USD",
-      "name": "Core PPI m/m",
-      "forecast": 0.2,
-      "actual": "",
-      "impact": "High",
-      "unit": "%",
-      "effect": "Higher bullish"
-    },
-    {
-      "time": "16:45",
-      "c": "NZD",
-      "name": "Current account % GDP",
-      "forecast": -3.7,
+      "name": "Industrial production (time provisional)",
+      "forecast": "",
       "actual": "",
       "impact": "Medium",
-      "unit": "%",
-      "effect": "Higher bullish"
+      "unit": "",
+      "effect": "Context dependent"
+    },
+    {
+      "time": "09:00",
+      "c": "USD",
+      "name": "Fed Bowman speech",
+      "forecast": "",
+      "actual": "",
+      "impact": "Medium",
+      "unit": "",
+      "effect": "Context dependent"
     }
   ],
-  "regime": "Risk-off",
-  "thesis": "Asian equity weakness and defensive USD demand; China demand misses and commodity weakness pressure AUD. No fully assessed currency or qualified signal. Yield scores: <=1bp neutral, >1 to <5bp moderate, >=5bp strong. US cash equities not yet open; other holiday closures unverified. ECB, BOE, BOJ decisions later this week.",
-  "invalidation": "Risk recovery, softer US PPI, hawkish non-US repricing or commodity rebound; USDJPY vulnerable to BOJ tightening and intervention.",
-  "sources": "2026-12-15 research; Reuters early Asia Dec 14 20:24 ET https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096; Reuters Dec 15 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/; XTB Dec 15 08:34 displayed local time https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-key-us-ppi-report-and-zew-data-from-germany; yields Dec 14/11 https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/ https://lzzo.com/bonds/germany/2-year https://ca.investing.com/rates-bonds/uk-2-year-bond-yield-historical-data https://watchtowerterminal.com/government-bond-yield-curves/ https://theeconomypulse.com/recap/2026-12-11/ https://ca.investing.com/rates-bonds/switzerland-2-year-bond-yield-historical-data https://watchtowerterminal.com/government-bond-yield-curves/ https://ca.investing.com/rates-bonds/australia-2-year-bond-yield-historical-data https://www.investing.com/rates-bonds/new-zealand-2-years-bond-yield-historical-data",
+  "regime": "Mixed",
+  "thesis": "Prior equity selloff followed by partial Asian and US futures recovery. USD observed leader; AUD/NZD weak in reported FX, no complete composite ranking. No qualified signals. Yield scoring <=1bp neutral, >1 to <5 moderate, >=5 strong. UK CPI actual unverified; calendar times provisional, US cash equities closed before open; holidays unverified.",
+  "invalidation": "Risk recovery, weaker US demand, hawkish non-US repricing, oil recovery; USDJPY intervention or BOJ surprise.",
+  "sources": "Reuters/Euronext Dec 16 07:47 displayed https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom; XTB Dec 16 07:33 displayed https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026; Reuters Dec 15 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/; Scotiabank Dec 15 07:50 EST https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/daily-points/dailypoints20261215.pdf; Watchtower Dec 15 https://watchtowerterminal.com/government-bond-yield-curves/",
   "pairBriefings": {
     "EURUSD": {
       "outlook": "WAIT",
-      "reason": "ECB event risk offsets USD defensive demand",
-      "invalidation": "Hawkish ECB or softer US PPI"
+      "reason": "Conditional downside on weak ZEW; ECB risk",
+      "invalidation": "Hawkish ECB or soft US sales"
     },
     "GBPUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside: weak labor and defensive USD",
-      "invalidation": "Hawkish BoE or softer US PPI"
+      "reason": "CPI and BOE uncertainty",
+      "invalidation": "CPI surprise or BOE repricing"
     },
     "USDJPY": {
       "outlook": "WAIT",
-      "reason": "Conditional upside from USD demand but BOJ hike and intervention risks; 293bp indicative 2Y spread vs 294 prior",
-      "invalidation": "BOJ repricing, intervention or narrowing spread"
+      "reason": "Conditional upside from USD demand and Japanese import burden; stale JPY yield prevents spread assessment",
+      "invalidation": "Hawkish BOJ, intervention or narrowing yield spread"
     },
     "USDCHF": {
       "outlook": "WAIT",
-      "reason": "Competing defensive currencies; CHF yield decline",
-      "invalidation": "Relative policy or yield reversal"
+      "reason": "Competing defensive currencies",
+      "invalidation": "Relative policy shift"
     },
     "USDCAD": {
       "outlook": "WAIT",
-      "reason": "Conditional upside on commodity weakness",
-      "invalidation": "Oil rebound or strong Canadian data"
+      "reason": "Conditional upside on weak oil",
+      "invalidation": "Oil recovery"
     },
     "AUDUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside on China demand miss, risk aversion and yield decline",
-      "invalidation": "China stimulus, risk recovery or softer US PPI"
+      "reason": "Conditional downside on Australian activity and credit stress",
+      "invalidation": "Credit outlook improvement or strong data"
     },
     "NZDUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside on risk aversion",
-      "invalidation": "Risk recovery or strong NZ data"
+      "reason": "Unresolved; mixed risk backdrop",
+      "invalidation": "Risk recovery or domestic surprise"
     }
   }
 }
