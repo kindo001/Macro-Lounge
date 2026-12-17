@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "session": "London",
   "scores": {
     "USD": [
       null,
-      -1,
+      1,
       null,
       null,
       null
@@ -12,12 +12,12 @@
     "EUR": [
       null,
       null,
-      -1,
+      null,
       null,
       null
     ],
     "GBP": [
-      null,
+      -1,
       null,
       null,
       null,
@@ -39,72 +39,72 @@
     ],
     "CAD": [
       null,
-      0,
       null,
       null,
-      -1
+      null,
+      1
     ],
     "AUD": [
       null,
       null,
+      -1,
       null,
-      null,
-      -1
+      null
     ],
     "NZD": [
       null,
       null,
-      null,
+      -1,
       null,
       null
     ]
   },
   "notes": {
-    "USD": "Dollar index 106.01; January hike probability 81.5%, prior comparable probability unverified; softer PPI, exact surprise unverified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
-    "EUR": "German ZEW 24 below expectations; ECB hike expected. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
-    "GBP": "UK CPI pending verification; BOE decision tomorrow. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
-    "JPY": "Exports 11.5% vs 15.1% expected; manufacturing PMI 54.8; mixed data; trade deficit 1.2 trillion yen; USDJPY 162.04. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
-    "CHF": "No fresh domestic surprise or policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
-    "CAD": "Oil near four-month lows after Tuesday decline; terms-of-trade headwind. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
-    "AUD": "Activity contracted; bank credit stress warning; no verified consensus. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026",
-    "NZD": "NZD down 0.3%; domestic surprise and funding repricing unverified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026"
+    "USD": "DXY 106.65; January hike probability 80.4%; no matched prior quote; 2Y +4bp Dec16. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/ https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil https://fxmacrodata.com/rates/gov-bond-2y",
+    "EUR": "ECB expected hike to 2.75% deposit rate; not a fresh repricing measure. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/ https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil https://fxmacrodata.com/rates/gov-bond-2y",
+    "GBP": "BoE hike probability 74%, down after soft inflation; score policy only. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/ https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil https://fxmacrodata.com/rates/gov-bond-2y",
+    "JPY": "USDJPY 162.1 reported; BOJ decision Friday; higher oil import costs negative. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/ https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil https://fxmacrodata.com/rates/gov-bond-2y",
+    "CHF": "No fresh domestic or policy impulse verified. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/ https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil https://fxmacrodata.com/rates/gov-bond-2y",
+    "CAD": "Oil rebound supports terms of trade; no fresh domestic surprise verified. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/ https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil https://fxmacrodata.com/rates/gov-bond-2y",
+    "AUD": "Jobs +17.9k vs 20–25k expected; unemployment 4.8 vs 4.9%; full-time jobs -41.8k; net modest negative. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/ https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil https://fxmacrodata.com/rates/gov-bond-2y",
+    "NZD": "GDP 0.3% q/q vs 0.5%, 1.7% y/y vs 2.1%; counted once. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/ https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil https://fxmacrodata.com/rates/gov-bond-2y"
   },
   "yields": {
     "USD": {
-      "current": 4.689,
-      "previous": 4.7356,
-      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
-      "time": "Dec 15 Reuters reported change -4.66bp; previous reconstructed"
+      "current": 4.71,
+      "previous": 4.67,
+      "source": "https://fxmacrodata.com/rates/gov-bond-2y",
+      "time": "Dec 16 vs Dec 15; previous from +4bp"
     },
     "EUR": {
-      "current": 2.95,
+      "current": 2.93,
       "previous": "",
       "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
-      "time": "Dec 15"
+      "time": "Dec 16 Germany"
     },
     "GBP": {
-      "current": 4.55,
+      "current": 4.49,
       "previous": "",
       "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
-      "time": "Dec 14 stale"
+      "time": "Dec 15 stale"
     },
     "JPY": {
-      "current": 1.79,
-      "previous": "",
-      "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
-      "time": "Dec 14 stale"
+      "current": 1.82,
+      "previous": 1.79,
+      "source": "https://fxmacrodata.com/rates/gov-bond-2y",
+      "time": "Dec 15 vs previous reading; stale for scoring"
     },
     "CHF": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 0.25,
+      "previous": 0.29,
+      "source": "https://fxmacrodata.com/rates/gov-bond-2y",
+      "time": "Dec 14 stale; previous reconstructed"
     },
     "CAD": {
-      "current": 3.15,
-      "previous": 3.14,
-      "source": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/daily-points/dailypoints20261215.pdf",
-      "time": "Dec 15 07:50 ET snapshot vs one day prior"
+      "current": 3.13,
+      "previous": "",
+      "source": "https://watchtowerterminal.com/government-bond-yield-curves/",
+      "time": "Dec 15 stale"
     },
     "AUD": {
       "current": 4.54,
@@ -113,155 +113,135 @@
       "time": "Dec 9 stale"
     },
     "NZD": {
-      "current": "",
-      "previous": "",
-      "source": "",
-      "time": ""
+      "current": 3.84,
+      "previous": 3.84,
+      "source": "https://fxmacrodata.com/rates/gov-bond-2y",
+      "time": "Dec 14 stale"
     }
   },
   "banks": {
     "USD": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
+      "evidence": "DXY 106.65; January hike probability 80.4%; no matched prior quote; 2Y +4bp Dec16. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
     },
     "EUR": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
+      "evidence": "ECB expected hike to 2.75% deposit rate; not a fresh repricing measure. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
     },
     "GBP": {
-      "stance": "Unknown",
-      "change": "",
-      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
+      "stance": "Hawkish",
+      "change": -1,
+      "evidence": "BoE hike probability 74%, down after soft inflation; score policy only. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
     },
     "JPY": {
       "stance": "Hawkish",
       "change": "",
-      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
+      "evidence": "USDJPY 162.1 reported; BOJ decision Friday; higher oil import costs negative. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
     },
     "CHF": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
+      "evidence": "No fresh domestic or policy impulse verified. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
     },
     "CAD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
+      "evidence": "Oil rebound supports terms of trade; no fresh domestic surprise verified. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
     },
     "AUD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
+      "evidence": "Jobs +17.9k vs 20–25k expected; unemployment 4.8 vs 4.9%; full-time jobs -41.8k; net modest negative. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
     },
     "NZD": {
       "stance": "Unknown",
       "change": "",
-      "evidence": "No comparable fresh policy repricing verified. https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom"
+      "evidence": "GDP 0.3% q/q vs 0.5%, 1.7% y/y vs 2.1%; counted once. https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
     }
   },
   "events": [
     {
-      "time": "02:00",
-      "c": "GBP",
-      "name": "CPI",
-      "forecast": "",
-      "actual": "",
-      "impact": "High",
-      "unit": "",
-      "effect": "Context dependent"
-    },
-    {
       "time": "04:00",
       "c": "EUR",
-      "name": "Flash eurozone PMI",
-      "forecast": "",
+      "name": "German ifo (time disputed; provisional)",
+      "forecast": "90.9",
       "actual": "",
       "impact": "Medium",
-      "unit": "",
-      "effect": "Context dependent"
+      "unit": "index",
+      "effect": "Higher bullish"
     },
     {
-      "time": "04:30",
+      "time": "05:00",
+      "c": "EUR",
+      "name": "Final CPI y/y",
+      "forecast": "3.7",
+      "actual": "",
+      "impact": "Medium",
+      "unit": "%",
+      "effect": "Higher bullish"
+    },
+    {
+      "time": "07:00",
       "c": "GBP",
-      "name": "Flash PMI",
-      "forecast": "",
-      "actual": "",
-      "impact": "Medium",
-      "unit": "",
-      "effect": "Context dependent"
-    },
-    {
-      "time": "08:30",
-      "c": "USD",
-      "name": "Retail sales",
-      "forecast": "",
+      "name": "BoE rate decision",
+      "forecast": "4.25",
       "actual": "",
       "impact": "High",
-      "unit": "",
-      "effect": "Context dependent"
+      "unit": "%",
+      "effect": "Higher bullish"
     },
     {
-      "time": "",
-      "c": "USD",
-      "name": "Industrial production (time provisional)",
-      "forecast": "",
+      "time": "08:15",
+      "c": "EUR",
+      "name": "ECB deposit rate decision",
+      "forecast": "2.75",
       "actual": "",
-      "impact": "Medium",
-      "unit": "",
-      "effect": "Context dependent"
-    },
-    {
-      "time": "09:00",
-      "c": "USD",
-      "name": "Fed Bowman speech",
-      "forecast": "",
-      "actual": "",
-      "impact": "Medium",
-      "unit": "",
-      "effect": "Context dependent"
+      "impact": "High",
+      "unit": "%",
+      "effect": "Higher bullish"
     }
   ],
-  "regime": "Mixed",
-  "thesis": "Prior equity selloff followed by partial Asian and US futures recovery. USD observed leader; AUD/NZD weak in reported FX, no complete composite ranking. No qualified signals. Yield scoring <=1bp neutral, >1 to <5 moderate, >=5 strong. UK CPI actual unverified; calendar times provisional, US cash equities closed before open; holidays unverified.",
-  "invalidation": "Risk recovery, weaker US demand, hawkish non-US repricing, oil recovery; USDJPY intervention or BOJ surprise.",
-  "sources": "Reuters/Euronext Dec 16 07:47 displayed https://live.euronext.com/en/financial-news/dollar-advances-against-yen-and-aussie-rate-hikes-loom; XTB Dec 16 07:33 displayed https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026; Reuters Dec 15 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/; Scotiabank Dec 15 07:50 EST https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/daily-points/dailypoints20261215.pdf; Watchtower Dec 15 https://watchtowerterminal.com/government-bond-yield-curves/",
+  "regime": "Risk-on",
+  "thesis": "Equity rebound led by technology, oil rising on Gulf supply risk; risk-on provisional, currency-specific risk scores withheld because oil and domestic data complicate attribution. Partial subtotals USD +3, CAD +1, JPY -1, AUD/NZD -2, GBP -3; no complete ranking or qualified signal. US cash equities not yet open; holidays unverified. Overnight NZ GDP and AUD jobs occurred Dec16 ET. Yield scores use <=1bp neutral, >1 to <5 moderate, >=5 strong; stale yields excluded.",
+  "invalidation": "Equity reversal, oil reversal, unexpected central bank guidance; USDJPY especially sensitive to BOJ tightening or intervention and narrowing matched yield spread.",
+  "sources": "Reuters Dec17 updated 00:48 displayed https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/; XTB Dec17 06:44 displayed https://www.xtb.com/en/market-analysis/morning-wrap-central-banks-decisions-day-wall-street-rebound-and-rising-oil; FXMacroData Dec16/15/14/9 observations https://fxmacrodata.com/rates/gov-bond-2y; Watchtower Dec16 publication https://watchtowerterminal.com/government-bond-yield-curves/; calendar Dec17 EAT converted to ET https://www.globalinstituteoftrading.com/research/economic-calendar?date=2026-12-15&days=0",
   "pairBriefings": {
     "EURUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside on weak ZEW; ECB risk",
-      "invalidation": "Hawkish ECB or soft US sales"
+      "reason": "ECB decision pending; conditional downside if guidance disappoints",
+      "invalidation": "Hawkish ECB surprise"
     },
     "GBPUSD": {
       "outlook": "WAIT",
-      "reason": "CPI and BOE uncertainty",
-      "invalidation": "CPI surprise or BOE repricing"
+      "reason": "Conditional downside from reduced hike odds",
+      "invalidation": "Hawkish BoE surprise"
     },
     "USDJPY": {
       "outlook": "WAIT",
-      "reason": "Conditional upside from USD demand and Japanese import burden; stale JPY yield prevents spread assessment",
-      "invalidation": "Hawkish BOJ, intervention or narrowing yield spread"
+      "reason": "Conditional upside on dollar strength and oil import burden; BOJ risk; no matched current yield spread",
+      "invalidation": "Hawkish BOJ, intervention or spread compression"
     },
     "USDCHF": {
       "outlook": "WAIT",
-      "reason": "Competing defensive currencies",
+      "reason": "No fresh CHF impulse",
       "invalidation": "Relative policy shift"
     },
     "USDCAD": {
       "outlook": "WAIT",
-      "reason": "Conditional upside on weak oil",
-      "invalidation": "Oil recovery"
+      "reason": "Oil rebound may support CAD",
+      "invalidation": "Oil reversal"
     },
     "AUDUSD": {
       "outlook": "WAIT",
-      "reason": "Conditional downside on Australian activity and credit stress",
-      "invalidation": "Credit outlook improvement or strong data"
+      "reason": "Mixed jobs and equity rebound",
+      "invalidation": "Stronger domestic data or risk reversal"
     },
     "NZDUSD": {
       "outlook": "WAIT",
-      "reason": "Unresolved; mixed risk backdrop",
-      "invalidation": "Risk recovery or domestic surprise"
+      "reason": "Conditional downside on GDP miss, offset by equity rebound",
+      "invalidation": "Hawkish RBNZ repricing or sustained risk rally"
     }
   }
 }
